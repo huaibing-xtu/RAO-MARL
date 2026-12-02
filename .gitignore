@@ -1,0 +1,41 @@
+# Local Python/runtime files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.env
+.env.*
+
+# Locally generated training/evaluation artifacts
+runs/
+results/
+checkpoints/
+replay/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.npz
+*.npy
+dataset_stats.json
+train_history.json
+*.log
+*.tmp
+
+# Raw CSVs are restored locally from the lossless distributed parts
+/data/case33_3min_final/*.csv
+
+# No manuscript or images in this source-only release
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.tex
+*.bib
+*.html

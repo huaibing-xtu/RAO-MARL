@@ -1,0 +1,208 @@
+{
+  "representation": "Lossless copies of original simulator inputs; no trained model or replay",
+  "profile_interval_minutes": 3,
+  "timestamp_timezone": "Naive original MAPDN timestamps; no timezone conversion applied",
+  "files": [
+    {
+      "name": "load_active.csv",
+      "bytes": 351655119,
+      "sha256": "35c7657e886e46d8f2685540db1ee0ae327ec9446e21270217bbde190fc2365f",
+      "original_source": "environments/var_voltage_control/data/case33_3min_final/load_active.csv",
+      "columns": [
+        "DateTime",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "rows": 526080,
+      "first_timestamp": "2012-01-01 00:03:00",
+      "last_timestamp": "2015-01-01 00:00:00",
+      "encoding": "gzip stream split into consecutive binary parts; concatenate before decompression",
+      "parts": [
+        {
+          "name": "load_active.csv.gz.part001",
+          "bytes": 20971520,
+          "sha256": "af01397cb70516b796e06c3844f8ea0bd5391e4a153b04686d37e44fde54bad4"
+        },
+        {
+          "name": "load_active.csv.gz.part002",
+          "bytes": 20971520,
+          "sha256": "6107e6d7851f34b0e374e37ade49300ba82e3a38ff7d09804815086832a34ccb"
+        },
+        {
+          "name": "load_active.csv.gz.part003",
+          "bytes": 20971520,
+          "sha256": "563f52586788dfcbb22266326c29e5ee54c98f8618f553e53eafbb21a1abc036"
+        },
+        {
+          "name": "load_active.csv.gz.part004",
+          "bytes": 20971520,
+          "sha256": "c90087bb3e93af5ca08161f8c118fef37973920152d5431ac03dd20b70a75982"
+        },
+        {
+          "name": "load_active.csv.gz.part005",
+          "bytes": 20971520,
+          "sha256": "3e886866c74f482ce6692415d85f599bf11274a0191b0809b2f39dbe34b0df53"
+        },
+        {
+          "name": "load_active.csv.gz.part006",
+          "bytes": 20971520,
+          "sha256": "9cac57650937a7e669937987736956adbe525c2d5bbb966d652fef8d197fa098"
+        },
+        {
+          "name": "load_active.csv.gz.part007",
+          "bytes": 2284418,
+          "sha256": "1c6467fbc99513a04c30cdbb94643877edbc088ceeb5075908a9e38661175426"
+        }
+      ]
+    },
+    {
+      "name": "load_reactive.csv",
+      "bytes": 356496345,
+      "sha256": "0f296701a1f01be68cc63b19dc3787baa2883e101979dd5c5acc9e89b280cdc3",
+      "original_source": "environments/var_voltage_control/data/case33_3min_final/load_reactive.csv",
+      "columns": [
+        "DateTime",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "rows": 526080,
+      "first_timestamp": "2012-01-01 00:03:00",
+      "last_timestamp": "2015-01-01 00:00:00",
+      "encoding": "gzip stream split into consecutive binary parts; concatenate before decompression",
+      "parts": [
+        {
+          "name": "load_reactive.csv.gz.part001",
+          "bytes": 20971520,
+          "sha256": "3cf6b18ca73464fa247e341e53e27ccee0f7984b99b45ad42f1e7a9e6c57421b"
+        },
+        {
+          "name": "load_reactive.csv.gz.part002",
+          "bytes": 20971520,
+          "sha256": "0af5da62b4039233a27a0a04b5c4d72725ddcbafd2f909208bc25229db32eb20"
+        },
+        {
+          "name": "load_reactive.csv.gz.part003",
+          "bytes": 20971520,
+          "sha256": "ceaafea362f24a2eb5093cc83b513390c5f92867bffbf44ffc6c16d31a7c5b05"
+        },
+        {
+          "name": "load_reactive.csv.gz.part004",
+          "bytes": 20971520,
+          "sha256": "955fe6829c8976bd79de05061df14fe78347b460e8152960375ff81a84418c3a"
+        },
+        {
+          "name": "load_reactive.csv.gz.part005",
+          "bytes": 20971520,
+          "sha256": "bb6452e0f354c676f732543fd55e4fa20051d0b0e0ab3ae3ad47388dcb5672da"
+        },
+        {
+          "name": "load_reactive.csv.gz.part006",
+          "bytes": 20971520,
+          "sha256": "8e9696352404aca0bf70dd0706e931605a1657a3fe4bc52c005549d9262b13a2"
+        },
+        {
+          "name": "load_reactive.csv.gz.part007",
+          "bytes": 20971520,
+          "sha256": "f7b926072329644331a50cb8148d4c85425c30d75ec8f5bf4d0b839fc707dd77"
+        },
+        {
+          "name": "load_reactive.csv.gz.part008",
+          "bytes": 7575268,
+          "sha256": "a10417c03e8d2622f9dc6143f24ac246587db66d4f4cbee127a65f5be84ff452"
+        }
+      ]
+    },
+    {
+      "name": "pv_active.csv",
+      "bytes": 54296160,
+      "sha256": "a5d64f59e8e291f366768d601f16fe95662a5d25ccba86f21d31d04e940db9ef",
+      "original_source": "environments/var_voltage_control/data/case33_3min_final/pv_active.csv",
+      "columns": [
+        "DateTime",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "rows": 526080,
+      "first_timestamp": "2012-01-01 00:03:00",
+      "last_timestamp": "2015-01-01 00:00:00",
+      "encoding": "gzip stream split into consecutive binary parts; concatenate before decompression",
+      "parts": [
+        {
+          "name": "pv_active.csv.gz.part001",
+          "bytes": 14551818,
+          "sha256": "ef1175f264248b85390129906cce9374ee81af1d05603d8b6edcbe56d192de37"
+        }
+      ]
+    }
+  ],
+  "network": {
+    "name": "model.p",
+    "bytes": 39024,
+    "sha256": "b9452fa9896fc709258edd4cb7c431aec2ef348a090fd4184ada21dc821d3ef3",
+    "kind": "Initial pandapower IEEE 33-bus network, not neural-network weights"
+  }
+}

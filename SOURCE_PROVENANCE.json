@@ -1,0 +1,147 @@
+[
+  {
+    "path": "seta/algorithm.py",
+    "source": "offline_safe/algos/ma_bcq_retain_lag_v3.py",
+    "source_sha256": "5330ccb3710f4174dcf99010d2c8dd60717ae4cc9066cb739f102a3a92522bce",
+    "exported_sha256": "ace0eae75b20df7a2f6df650c1bd40f80f50c5d788fa3143ca28c1c253b2e0fd",
+    "changes": [
+      "Updated import paths for the standalone seta package"
+    ]
+  },
+  {
+    "path": "seta/networks.py",
+    "source": "offline_safe/models/nets.py",
+    "source_sha256": "b6a7e686bb1cc3e69c3294d3e5a838ad670240c1ce84345ba664508bf4422b7b",
+    "exported_sha256": "b6a7e686bb1cc3e69c3294d3e5a838ad670240c1ce84345ba664508bf4422b7b",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/registry.py",
+    "source": "offline_safe/models/registry.py",
+    "source_sha256": "7cb76f2442e9d7f308a58c9e7e645dd299b44fad767e2907f818c089f2e23d7b",
+    "exported_sha256": "4be2a0dd05a997f578d4bfdae6f7676b75e143ddab246672fef312daf21817f3",
+    "changes": [
+      "Updated import paths for the standalone seta package"
+    ]
+  },
+  {
+    "path": "seta/replay.py",
+    "source": "offline_safe/dataset/replay_buffer_v3.py",
+    "source_sha256": "723ddcdfe019814019d8ed3fb8d413e27c6d88959a70bc92d12e8682aa64878e",
+    "exported_sha256": "723ddcdfe019814019d8ed3fb8d413e27c6d88959a70bc92d12e8682aa64878e",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/metrics.py",
+    "source": "offline_safe/eval/safety_metrics.py",
+    "source_sha256": "0fb76f54b941a1ca42525d5fe2260930e2f43fe2d679602467a21319c7bfb063",
+    "exported_sha256": "0fb76f54b941a1ca42525d5fe2260930e2f43fe2d679602467a21319c7bfb063",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/multiagentenv.py",
+    "source": "environments/multiagentenv.py",
+    "source_sha256": "185d0d8ec93460f7c742b3c114363c79cb52fb3a0c217ab7e8ef8189f931f3dc",
+    "exported_sha256": "e41a6421e97b96199e8e292973121aa146b1638e751f6d63af095d31f4a322ec",
+    "changes": [
+      "Removed visualization-only methods: render"
+    ]
+  },
+  {
+    "path": "seta/environment.py",
+    "source": "environments/var_voltage_control/voltage_control_env.py",
+    "source_sha256": "d7c4cfda75b2679606a1839b5af4a19157da34b33d76c1a875ee42162dbf806f",
+    "exported_sha256": "cce34aea80ba1d3b408819c698fd849e322dfb3412189749e69cb7f7d885dd7f",
+    "changes": [
+      "Removed visualization-only methods: _init_render, render, res_pf_plot",
+      "Updated import paths for the standalone seta package"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/bowl.py",
+    "source": "environments/var_voltage_control/voltage_barrier/bowl.py",
+    "source_sha256": "bbf40d4847530e9e17e4422a7d537fe2574ef79e9b743529853499d50175ec14",
+    "exported_sha256": "bbf40d4847530e9e17e4422a7d537fe2574ef79e9b743529853499d50175ec14",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/bump.py",
+    "source": "environments/var_voltage_control/voltage_barrier/bump.py",
+    "source_sha256": "dabd039fcc5eceff32f2239461ac600ec1d6fcc8bd5ecdfd768457f95b728a66",
+    "exported_sha256": "dabd039fcc5eceff32f2239461ac600ec1d6fcc8bd5ecdfd768457f95b728a66",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/courant_beltrami.py",
+    "source": "environments/var_voltage_control/voltage_barrier/courant_beltrami.py",
+    "source_sha256": "2145607b246fa41a5142150e7b274a301310328dc6a0cc1e59a551c6173871da",
+    "exported_sha256": "2145607b246fa41a5142150e7b274a301310328dc6a0cc1e59a551c6173871da",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/l1.py",
+    "source": "environments/var_voltage_control/voltage_barrier/l1.py",
+    "source_sha256": "3da6b01bb228e23f71445a2fa3da4ea142f02c71427eba015cbea78a42d2c04a",
+    "exported_sha256": "3da6b01bb228e23f71445a2fa3da4ea142f02c71427eba015cbea78a42d2c04a",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/l2.py",
+    "source": "environments/var_voltage_control/voltage_barrier/l2.py",
+    "source_sha256": "82b7398c87255aa22a4e63cfc779a2afb2d217875392ec12e66ca73296d91736",
+    "exported_sha256": "82b7398c87255aa22a4e63cfc779a2afb2d217875392ec12e66ca73296d91736",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/voltage_barrier_backend.py",
+    "source": "environments/var_voltage_control/voltage_barrier/voltage_barrier_backend.py",
+    "source_sha256": "bc85ce56b9f94d8bf52717a2c4061d4766c4dc20e7d213da852835aa152cfb54",
+    "exported_sha256": "bc85ce56b9f94d8bf52717a2c4061d4766c4dc20e7d213da852835aa152cfb54",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/voltage_barrier/voltage_barrier_registry.py",
+    "source": "environments/var_voltage_control/voltage_barrier/voltage_barrier_registry.py",
+    "source_sha256": "f31667364852ddb825dc7d61de8ee92d6ce95336d17e011897e84fd009191cc9",
+    "exported_sha256": "f31667364852ddb825dc7d61de8ee92d6ce95336d17e011897e84fd009191cc9",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  },
+  {
+    "path": "seta/split_environment.py",
+    "source": "experiments/rao_revalidation/run_20261118_1536/common.py",
+    "source_sha256": "8059eb1f2f9fdbb2d3bda04d1be5c4f6053bf0f701171d2a9354286c68219d30",
+    "exported_sha256": "896b157bc77f338f42d26460e49e9c56a93209a63a5f69c2aae87d60cf5a8e2b",
+    "changes": [
+      "Extracted SplitVoltageControl class and original interval() helper; class body unchanged; imports isolated"
+    ]
+  },
+  {
+    "path": "data/case33_3min_final/model.p",
+    "source": "environments/var_voltage_control/data/case33_3min_final/model.p",
+    "source_sha256": "b9452fa9896fc709258edd4cb7c431aec2ef348a090fd4184ada21dc821d3ef3",
+    "exported_sha256": "b9452fa9896fc709258edd4cb7c431aec2ef348a090fd4184ada21dc821d3ef3",
+    "changes": [
+      "Byte-identical copy"
+    ]
+  }
+]

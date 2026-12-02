@@ -1,0 +1,4 @@
+# Preserve source and data bytes so SHA256 checks work after cloning on any OS.
+* -text
+*.p binary
+*.part* binary

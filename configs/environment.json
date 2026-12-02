@@ -1,0 +1,26 @@
+{
+  "voltage_barrier_type": "l1",
+  "voltage_weight": 1.0,
+  "q_weight": 0.1,
+  "line_weight": null,
+  "dq_dv_weight": null,
+  "history": 1,
+  "pv_scale": 0.6,
+  "demand_scale": 1.0,
+  "state_space": [
+    "pv",
+    "demand",
+    "reactive",
+    "vm_pu",
+    "va_degree"
+  ],
+  "v_upper": 1.05,
+  "v_lower": 0.95,
+  "data_path": "data/case33_3min_final",
+  "episode_limit": 480,
+  "action_scale": 0.8,
+  "action_bias": 0.0,
+  "mode": "distributed",
+  "reset_action": true,
+  "seed": 20261118
+}

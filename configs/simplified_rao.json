@@ -1,0 +1,55 @@
+{
+  "method": "Simplified RAO-MARL",
+  "constructor": {
+    "device": "cpu",
+    "gamma": 0.99,
+    "tau": 0.005,
+    "phi": 0.05,
+    "latent_dim": 16,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0003,
+    "vae_lr": 0.0003,
+    "lag_lr": 0.0001,
+    "cost_limit": 8.503850853505579,
+    "bc_coef": 0.58,
+    "bc_coef_end": 0.14,
+    "action_l2_coef": 0.0001,
+    "cql_alpha_reward": 0.05,
+    "cql_alpha_cost": 0.05,
+    "warmup_actor_steps": 1000,
+    "lambda_warmup_steps": 1000,
+    "actor_model_name": "mlp",
+    "critic_model_name": "maac",
+    "actor_hidden_dims": [
+      256,
+      256
+    ],
+    "critic_hidden_dims": [
+      512,
+      512
+    ],
+    "critic_attend_heads": 4,
+    "actor_update_interval": 2,
+    "critic_grad_clip": 10.0,
+    "actor_grad_clip": 10.0,
+    "safety_margin_coef": 0.25,
+    "cost_weight_coef": 0.0,
+    "budget_mix_ratio": 0.7,
+    "use_actor_filter_for_vae": true,
+    "use_actor_filter_for_actor": true,
+    "obs_dim": 50,
+    "state_dim": 144,
+    "n_agents": 6,
+    "act_dim": 1,
+    "action_low": -0.8,
+    "action_high": 0.8
+  },
+  "epochs": 24,
+  "batch_size": 256,
+  "drop_last": true,
+  "seeds": [
+    1,
+    2,
+    3
+  ]
+}

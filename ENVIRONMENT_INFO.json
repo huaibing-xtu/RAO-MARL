@@ -1,0 +1,30 @@
+{
+  "default_device": "cpu",
+  "reference_environment": {
+    "platform": "Windows AMD64",
+    "python": "3.10.20",
+    "direct_dependencies": {
+      "numpy": "2.2.6",
+      "torch": "2.9.0+cu128",
+      "pandas": "2.3.3",
+      "pandapower": "3.3.0",
+      "scipy": "1.15.3",
+      "networkx": "3.4.2",
+      "numba": "0.63.1"
+    }
+  },
+  "readme_environment": {
+    "platform": "Windows AMD64",
+    "python": "3.10.22",
+    "device": "cpu",
+    "direct_dependencies": {
+      "numpy": "2.2.6",
+      "torch": "2.9.0",
+      "pandas": "2.3.3",
+      "pandapower": "3.3.0",
+      "scipy": "1.15.3",
+      "networkx": "3.4.2",
+      "numba": "0.63.1"
+    }
+  }
+}
